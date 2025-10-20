@@ -1,0 +1,24 @@
+# Core dependencies  
+python-dotenv
+pydantic
+pydantic-settings
+
+# Data processing
+pandas
+openpyxl
+xlsxwriter
+
+# OpenAI API
+openai
+
+# Web framework
+streamlit
+
+# Logging
+loguru
+
+# Date handling
+python-dateutil
+
+# JSON handling
+orjson

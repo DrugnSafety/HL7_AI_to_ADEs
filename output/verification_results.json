@@ -1,0 +1,1477 @@
+[
+  {
+    "meta_data": {
+      "identifier_value": "CBNUH_ADRS_20240401_002",
+      "reference_id": "Patient/10342",
+      "resource_id": "10037",
+      "onset_date": "2023-03-10",
+      "recorded_date": "2024-04-01",
+      "note": "세파클러(cefaclor) 과민반응\r\n\r\n(1) 원인약 사용금지: 세파클러\r\n\r\n(2) 유사약 사용주의: 세파계열 항생제 및 페니실린 계열 항생제는 교차반응 가능성 높아 투약 제한 추천 \r\n- 암피실린, 세프라딘, 세파렉신, (아목시실린, 세프프로질, 세파드록실) 특히 사용주의\r\n(3) 사용가능약: \r\n(저위험) '23.10.10 세프트리악손, 세포독심 경구유발검사 음성\r\n(저위험) '23.10.10 아목시실린 피부반응검사, 경구유발검사 음성 \r\n(타 계열 항생제) 퀴놀론(quinolone), 마크로라이드(macrolide) 등 non-beta lactam 항생제는 일반적으로 사용 가능",
+      "description_total": "23.03.10 cefaclor -> 먹고 나서 5분 후 매스껍고 복통있어 화장실 갔다가 의식 잃고 쓰러짐 -> 아들이 119신고하여 효성병원 이송, 두드러기 (-)\r\n23.04.27 levofloxacin\r\n23.06.08  cefaclor -> 먹는 순간 숨이 가쁘고, 몸이 부워서 억지로 약을 토함, 1시간 가량 vomiting 수차례 한 후 호전\r\n\r\n약물알레르기 확진검사>\r\n'23.10.10 ceftriaxone SPT 이상반응+ , 이후 IDT equivocal (<- 페니라민 소량 투약 후) -> 정맥 유발검사 음성, cefpodoxime 경구유발검사 음성\r\n'23.10.10 amoxicillin SPT 음성 -> IDT 음성,경구 유발검사 음성\r\n.23.10. cefaclor 피부반응검사 양성"
+    },
+    "ADEs": [
+      {
+        "agent_name": "agent1",
+        "description_detailed": "23.03.10 cefaclor -> 먹고 나서 5분 후 매스껍고 복통있어 화장실 갔다가 의식 잃고 쓰러짐 -> 아들이 119신고하여 효성병원 이송, 두드러기 (-)",
+        "culprit_drug": {
+          "drug_name": "cefaclor",
+          "drug_code": null,
+          "drug_system": null
+        },
+        "증상_발생일": "2023-03-10",
+        "증상_발생시간": 5,
+        "증상": {
+          "피부": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "호흡기계": {
+            "발생여부": true,
+            "구체적인_증상": [
+              "숨이 가쁘다"
+            ],
+            "CTCAE_grade": "1"
+          },
+          "소화기계": {
+            "발생여부": true,
+            "구체적인_증상": [
+              "매스껍고 복통",
+              "구토"
+            ],
+            "CTCAE_grade": "1"
+          },
+          "심혈관계": {
+            "발생여부": true,
+            "구체적인_증상": [
+              "의식 잃고 쓰러짐"
+            ],
+            "CTCAE_grade": "1"
+          },
+          "신경계": {
+            "발생여부": true,
+            "구체적인_증상": [
+              "의식 잃음"
+            ],
+            "CTCAE_grade": "1"
+          },
+          "아나필락시스": {
+            "발생여부": true,
+            "구체적인_증상": [
+              "의식 잃고 쓰러짐"
+            ],
+            "CTCAE_grade": "1"
+          },
+          "기타": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          }
+        },
+        "증상_CTCAE_grade": "1",
+        "인과성평가": "확실함",
+        "약물치료": {
+          "약물치료여부": false,
+          "치료약물": null,
+          "응급실_방문여부": true
+        }
+      },
+      {
+        "agent_name": "agent2",
+        "description_detailed": "원인약물: KWANGMYOUNG CEFACLOR CAP 250mg / (코드: A29502491) / 증상: 아나필락시스 / 중증도: severe / 발생: 2023-03-10",
+        "culprit_drug": {
+          "drug_name": "KWANGMYOUNG CEFACLOR CAP 250mg",
+          "drug_code": "A29502491",
+          "drug_system": "https://biz.kpis.or.kr/CodeSystem/kdcode"
+        },
+        "증상_발생일": "2023-03-10",
+        "증상_발생시간": null,
+        "증상": {
+          "피부": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "호흡기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "소화기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "심혈관계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "신경계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "아나필락시스": {
+            "발생여부": true,
+            "구체적인_증상": [
+              "아나필락시스"
+            ],
+            "CTCAE_grade": "3"
+          },
+          "기타": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          }
+        },
+        "증상_CTCAE_grade": "3",
+        "인과성평가": "확실함",
+        "약물치료": {
+          "약물치료여부": true,
+          "치료약물": [
+            "페니라민"
+          ],
+          "응급실_방문여부": false
+        }
+      }
+    ],
+    "challenge_tests": [
+      {
+        "검사일": "2023-10-10",
+        "검사장소": null,
+        "검사약물": "ceftriaxone",
+        "검사약물_ATC코드": null,
+        "검사프로토콜": {
+          "검사유형": "SPT",
+          "검사방법": "피부반응검사",
+          "투여용량": null,
+          "투여경로": null
+        },
+        "검사결과": "양성",
+        "결과_onset_분": 15,
+        "결과_증상": "관찰된 증상 또는 null",
+        "전처치": "페니라민 소량 투약",
+        "비고": null,
+        "description_detailed": "'23.10.10 ceftriaxone SPT 이상반응+ , 이후 IDT equivocal (<- 페니라민 소량 투약 후)"
+      },
+      {
+        "검사일": "2023-10-10",
+        "검사장소": null,
+        "검사약물": "amoxicillin",
+        "검사약물_ATC코드": null,
+        "검사프로토콜": {
+          "검사유형": "SPT",
+          "검사방법": "피부반응검사",
+          "투여용량": null,
+          "투여경로": null
+        },
+        "검사결과": "음성",
+        "결과_onset_분": 15,
+        "결과_증상": "관찰된 증상 또는 null",
+        "전처치": null,
+        "비고": null,
+        "description_detailed": "'23.10.10 amoxicillin SPT 음성 -> IDT 음성,경구 유발검사 음성"
+      },
+      {
+        "검사일": "2023-10-10",
+        "검사장소": null,
+        "검사약물": "cefaclor",
+        "검사약물_ATC코드": null,
+        "검사프로토콜": {
+          "검사유형": "기타",
+          "검사방법": "피부반응검사",
+          "투여용량": null,
+          "투여경로": null
+        },
+        "검사결과": "양성",
+        "결과_onset_분": 15,
+        "결과_증상": "관찰된 증상 또는 null",
+        "전처치": null,
+        "비고": null,
+        "description_detailed": "'23.10. cefaclor 피부반응검사 양성"
+      }
+    ]
+  },
+  {
+    "meta_data": {
+      "identifier_value": "CBNUH_ADRS_20240401_005",
+      "reference_id": "Patient/10343",
+      "resource_id": "10039",
+      "onset_date": "2015-10-29",
+      "recorded_date": "2024-04-01",
+      "note": "세파클러(cefaclor) 과민반응\n\n(1) 원인약 사용금지: 세파클러, 아목시실린\n(2) 유사약 사용주의: 세파계열 항생제 및 페니실린 계열 항생제는 교차반응 가능성 높아 투약 제한 추천 \n- 암피실린, 세프라딘, 세파렉신, (아목시실린, 세프프로질, 세파드록실) 특히 사용주의\r\n(3) 사용가능약: \n(저위험) '15.11.16 세프트리악손, 세포독심 경구유발검사 음성으로 투약 가능 \n\n(타 계열 항생제) 퀴놀론(quinolone), 마크로라이드(macrolide) 등 non-beta lactam 항생제는 일반적으로 사용 가능",
+      "description_total": "감기로 약물 복용20분이 지난 후 발작적으로 기침이 나오면서 머리가 붓는 듯한 느낌이 들었으며 dyspnea 발생하여 본원 응급실 내원함. \r\n\r\n약물알레르기 확진검사>\r\n'15.11.25 amoxicillin 피부반응검사 양성\r\n'15.11.16 세프트리악손, 세포독심 경구유발검사 음성"
+    },
+    "ADEs": [
+      {
+        "agent_name": "agent1",
+        "description_detailed": "감기로 약물 복용20분이 지난 후 발작적으로 기침이 나오면서 머리가 붓는 듯한 느낌이 들었으며 dyspnea 발생하여 본원 응급실 내원함.",
+        "culprit_drug": null,
+        "증상_발생일": "YYYY-MM-DD",
+        "증상_발생시간": 20,
+        "증상": {
+          "피부": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "호흡기계": {
+            "발생여부": true,
+            "구체적인_증상": [
+              "기침",
+              "dyspnea"
+            ],
+            "CTCAE_grade": "1"
+          },
+          "소화기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "심혈관계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "신경계": {
+            "발생여부": true,
+            "구체적인_증상": [
+              "머리가 붓는 듯한 느낌"
+            ],
+            "CTCAE_grade": "1"
+          },
+          "아나필락시스": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "기타": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          }
+        },
+        "증상_CTCAE_grade": "1",
+        "인과성평가": "가능성 있음",
+        "약물치료": {
+          "약물치료여부": false,
+          "치료약물": null,
+          "응급실_방문여부": true
+        }
+      },
+      {
+        "agent_name": "agent2",
+        "description_detailed": "원인약물: CEFACLOR NELSON CAP 250mg / (코드: 656700280) / 증상: 호흡 곤란, 호흡 곤란 / 중증도: severe / 발생: 2015-10-29",
+        "culprit_drug": {
+          "drug_name": "CEFACLOR NELSON CAP 250mg",
+          "drug_code": "656700280",
+          "drug_system": "https://biz.kpis.or.kr/CodeSystem/kdcode"
+        },
+        "증상_발생일": "2015-10-29",
+        "증상_발생시간": null,
+        "증상": {
+          "피부": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "호흡기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "소화기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "심혈관계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "신경계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "아나필락시스": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "기타": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          }
+        },
+        "증상_CTCAE_grade": "not_evaluated",
+        "인과성평가": "확실함",
+        "약물치료": {
+          "약물치료여부": true,
+          "치료약물": null,
+          "응급실_방문여부": true
+        }
+      }
+    ],
+    "challenge_tests": [
+      {
+        "검사일": "2015-11-25",
+        "검사장소": null,
+        "검사약물": "amoxicillin",
+        "검사약물_ATC코드": null,
+        "검사프로토콜": {
+          "검사유형": "SPT",
+          "검사방법": "피부반응검사",
+          "투여용량": null,
+          "투여경로": null
+        },
+        "검사결과": "양성",
+        "결과_onset_분": null,
+        "결과_증상": null,
+        "전처치": null,
+        "비고": null,
+        "description_detailed": "'15.11.25 amoxicillin 피부반응검사 양성"
+      },
+      {
+        "검사일": "2015-11-16",
+        "검사장소": null,
+        "검사약물": "세프트리악손, 세포독심",
+        "검사약물_ATC코드": null,
+        "검사프로토콜": {
+          "검사유형": "경구유발",
+          "검사방법": "경구유발검사",
+          "투여용량": null,
+          "투여경로": null
+        },
+        "검사결과": "음성",
+        "결과_onset_분": null,
+        "결과_증상": null,
+        "전처치": null,
+        "비고": null,
+        "description_detailed": "'15.11.16 세프트리악손, 세포독심 경구유발검사 음성"
+      }
+    ]
+  },
+  {
+    "meta_data": {
+      "identifier_value": "CBNUH_ADRS_20240402_001",
+      "reference_id": "Patient/10344",
+      "resource_id": "10041",
+      "onset_date": "2017-12-08",
+      "recorded_date": "2024-04-02",
+      "note": "진통소염제 (NSAID) 과민반응\r\n\r\n(1) 원인약 사용금지: 진통소염제 , 아스피린(이소프로필안티피린 포함)\r\n(2) 사용가능약: (저위험) 셀레콕십, 아세트아미노펜\r\n                    (타 계열) 트라마돌 등 마약성 진통제\r\n\r\n*고용량 아세트아미노펜(1000mg 이상)은 과민반응 증상 유발 가능하기 때문에 주의 필요",
+      "description_total": "'17.12.6 3년전 강남세브란스 비염 수술 → 퇴원약 먹고 호흡곤란+천식증상 발생 → 올해 봄 안마의자 사용 후 눌린 부분 urticaria 생겼음. 이후 몇차례 진통소염제 복용 후 전신 증상 발생 이력 있음\r\n\r\n약물알레르기 유발검사> \r\n'17.12.29 Celecoxib 경구유발검사 음성"
+    },
+    "ADEs": [
+      {
+        "agent_name": "agent1",
+        "description_detailed": "'17.12.6 3년전 강남세브란스 비염 수술 → 퇴원약 먹고 호흡곤란+천식증상 발생 → 올해 봄 안마의자 사용 후 눌린 부분 urticaria 생겼음. 이후 몇차례 진통소염제 복용 후 전신 증상 발생 이력 있음",
+        "culprit_drug": null,
+        "증상_발생일": "2017-12-06",
+        "증상_발생시간": null,
+        "증상": {
+          "피부": {
+            "발생여부": true,
+            "구체적인_증상": [
+              "urticaria"
+            ],
+            "CTCAE_grade": "1"
+          },
+          "호흡기계": {
+            "발생여부": true,
+            "구체적인_증상": [
+              "호흡곤란",
+              "천식증상"
+            ],
+            "CTCAE_grade": "1"
+          },
+          "소화기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "심혈관계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "신경계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "아나필락시스": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "기타": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          }
+        },
+        "증상_CTCAE_grade": "1",
+        "인과성평가": "가능성 있음",
+        "약물치료": {
+          "약물치료여부": false,
+          "치료약물": null,
+          "응급실_방문여부": false
+        }
+      },
+      {
+        "agent_name": "agent2",
+        "description_detailed": "원인약물: AFENAC TAB 100mg / (코드: 656000830) / 증상: 호흡 곤란, 호흡 곤란, 호흡 곤란 / 중증도: moderate / 발생: 2017-12-08",
+        "culprit_drug": {
+          "drug_name": "AFENAC TAB 100mg",
+          "drug_code": "656000830",
+          "drug_system": "https://biz.kpis.or.kr/CodeSystem/kdcode"
+        },
+        "증상_발생일": "2017-12-08",
+        "증상_발생시간": null,
+        "증상": {
+          "피부": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "호흡기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "소화기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "심혈관계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "신경계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "아나필락시스": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "기타": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          }
+        },
+        "증상_CTCAE_grade": "not_evaluated",
+        "인과성평가": "확실함",
+        "약물치료": {
+          "약물치료여부": true,
+          "치료약물": null,
+          "응급실_방문여부": false
+        }
+      }
+    ],
+    "challenge_tests": [
+      {
+        "검사일": "2017-12-29",
+        "검사장소": null,
+        "검사약물": "Celecoxib",
+        "검사약물_ATC코드": null,
+        "검사프로토콜": {
+          "검사유형": "경구유발",
+          "검사방법": "null",
+          "투여용량": "null",
+          "투여경로": null
+        },
+        "검사결과": "음성",
+        "결과_onset_분": null,
+        "결과_증상": null,
+        "전처치": null,
+        "비고": null,
+        "description_detailed": "'17.12.29 Celecoxib 경구유발검사 음성"
+      }
+    ]
+  },
+  {
+    "meta_data": {
+      "identifier_value": "CBNUH_ADRS_20240324_010",
+      "reference_id": "Patient/10345",
+      "resource_id": "10043",
+      "onset_date": "2020-11-30",
+      "recorded_date": "2024-03-26",
+      "note": "진통소염제 (NSAID) 과민반응\r\n\r\n(1) 원인약 사용금지: 진통소염제, 아스피린(이소프로필안티피린) \r\n(2) 사용가능약: 셀레콕십, 아세트아미노펜\r\n(타 계열) 트라마돌 등 마약성 진통제\r\n\r\n*고용량 아세트아미노펜(1000mg 이상)은 과민반응 유발 가능성 있어 투약 주의 필요",
+      "description_total": "'20.11.30 naproxen 복용 후 안검부종, 혈관부종, 전신 두드러기 발생하여 응급실 방문이력 \r\n'22.4 ketorolac 주사 맞고 anaphylaxis 발생\r\n약물알레르기 확진검사>\r\n'19.3.22 celecoxib OPT : 음성"
+    },
+    "ADEs": [
+      {
+        "agent_name": "agent1",
+        "description_detailed": "'20.11.30 naproxen 복용 후 안검부종, 혈관부종, 전신 두드러기 발생하여 응급실 방문이력",
+        "culprit_drug": {
+          "drug_name": "naproxen",
+          "drug_code": null,
+          "drug_system": null
+        },
+        "증상_발생일": "2020-11-30",
+        "증상_발생시간": null,
+        "증상": {
+          "피부": {
+            "발생여부": true,
+            "구체적인_증상": [
+              "안검부종",
+              "혈관부종",
+              "전신 두드러기"
+            ],
+            "CTCAE_grade": "1"
+          },
+          "호흡기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "소화기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "심혈관계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "신경계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "아나필락시스": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "기타": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          }
+        },
+        "증상_CTCAE_grade": "1",
+        "인과성평가": "확실함",
+        "약물치료": {
+          "약물치료여부": false,
+          "치료약물": null,
+          "응급실_방문여부": true
+        }
+      },
+      {
+        "agent_name": "agent2",
+        "description_detailed": "원인약물: Naxen F 500MG/T (Naproxen) / (코드: 643300110) / 증상: 혈관 부종, 혈관 부종 / 중증도: severe / 발생: 2020-11-30",
+        "culprit_drug": {
+          "drug_name": "Naxen F 500MG/T (Naproxen)",
+          "drug_code": "643300110",
+          "drug_system": "https://biz.kpis.or.kr/CodeSystem/kdcode"
+        },
+        "증상_발생일": "2020-11-30",
+        "증상_발생시간": null,
+        "증상": {
+          "피부": {
+            "발생여부": true,
+            "구체적인_증상": [
+              "부종",
+              "혈관 부종"
+            ],
+            "CTCAE_grade": "3"
+          },
+          "호흡기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "소화기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "심혈관계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "신경계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "아나필락시스": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "기타": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          }
+        },
+        "증상_CTCAE_grade": "3",
+        "인과성평가": "확실함",
+        "약물치료": {
+          "약물치료여부": true,
+          "치료약물": null,
+          "응급실_방문여부": true
+        }
+      },
+      {
+        "agent_name": "agent2",
+        "description_detailed": "원인약물: Ketocin 30MG/1ML/A (Ketorolac Tromethamine) / (코드: 649802851) / 증상: 혈관 부종, 혈관 부종 / 중증도: severe / 발생: 2020-11-30",
+        "culprit_drug": {
+          "drug_name": "Ketocin 30MG/1ML/A (Ketorolac Tromethamine)",
+          "drug_code": "649802851",
+          "drug_system": "https://biz.kpis.or.kr/CodeSystem/kdcode"
+        },
+        "증상_발생일": "2020-11-30",
+        "증상_발생시간": null,
+        "증상": {
+          "피부": {
+            "발생여부": true,
+            "구체적인_증상": [
+              "부종",
+              "혈관 부종"
+            ],
+            "CTCAE_grade": "3"
+          },
+          "호흡기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "소화기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "심혈관계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "신경계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "아나필락시스": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "기타": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          }
+        },
+        "증상_CTCAE_grade": "3",
+        "인과성평가": "확실함",
+        "약물치료": {
+          "약물치료여부": true,
+          "치료약물": null,
+          "응급실_방문여부": true
+        }
+      }
+    ],
+    "challenge_tests": [
+      {
+        "검사일": "2019-03-22",
+        "검사장소": null,
+        "검사약물": "celecoxib",
+        "검사약물_ATC코드": null,
+        "검사프로토콜": {
+          "검사유형": "기타",
+          "검사방법": "OPT",
+          "투여용량": null,
+          "투여경로": null
+        },
+        "검사결과": "음성",
+        "결과_onset_분": 15,
+        "결과_증상": null,
+        "전처치": null,
+        "비고": null,
+        "description_detailed": "'19.3.22 celecoxib OPT : 음성"
+      }
+    ]
+  },
+  {
+    "meta_data": {
+      "identifier_value": "CBNUH_ADRS_20240325_013",
+      "reference_id": "Patient/10346",
+      "resource_id": "10045",
+      "onset_date": "2022-06-22",
+      "recorded_date": "2024-03-26",
+      "note": "진통소염제 (NSAID) 과민반응\r\n\r\n(1) 원인약 사용금지: 진통소염제, 아스피린(이소프로필안티피린 포함) \r\n(2) 사용가능약: 셀레콕십, 아세트아미노펜\r\n                    (타 계열) 트라마돌 등 마약성 진통제\r\n\r\n*고용량 아세트아미노펜(1000mg 이상)은 과민반응 증상 유발 가능하기 때문에 주의 필요",
+      "description_total": "\"22.6.22 최근 allegic reaction 발생. 평소 NSAIDs 먹으면 30분 이내 angioedema, lyaryngeal edema+로 응급실 방문. 액상은 OK. AAP, tramadol은 OK -> 진통소염제 안먹어도 urticaria, 1회/1달, 한번 생기면 1주일 지속\n\r\n약물알레르기 확진검사>\n'22.7.15 celecoxib oral provocation test:- `\r\n"
+    },
+    "ADEs": [
+      {
+        "agent_name": "agent1",
+        "description_detailed": "22.6.22 최근 allegic reaction 발생. 평소 NSAIDs 먹으면 30분 이내 angioedema, lyaryngeal edema+로 응급실 방문. 액상은 OK. AAP, tramadol은 OK -> 진통소염제 안먹어도 urticaria, 1회/1달, 한번 생기면 1주일 지속",
+        "culprit_drug": {
+          "drug_name": "NSAIDs",
+          "drug_code": null,
+          "drug_system": null
+        },
+        "증상_발생일": "2022-06-22",
+        "증상_발생시간": 30,
+        "증상": {
+          "피부": {
+            "발생여부": true,
+            "구체적인_증상": [
+              "urticaria"
+            ],
+            "CTCAE_grade": "1"
+          },
+          "호흡기계": {
+            "발생여부": true,
+            "구체적인_증상": [
+              "angioedema",
+              "laryngeal edema"
+            ],
+            "CTCAE_grade": "1"
+          },
+          "소화기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "심혈관계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "신경계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "아나필락시스": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "기타": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          }
+        },
+        "증상_CTCAE_grade": "1",
+        "인과성평가": "확실함",
+        "약물치료": {
+          "약물치료여부": false,
+          "치료약물": null,
+          "응급실_방문여부": true
+        }
+      },
+      {
+        "agent_name": "agent2",
+        "description_detailed": "원인약물: Luckyfen 60MG/T (Loxoprofen) / (코드: 657800480) / 증상: 혈관 부종, 혈관 부종 / 중증도: severe / 발생: 2022-06-22",
+        "culprit_drug": {
+          "drug_name": "Luckyfen 60MG/T (Loxoprofen)",
+          "drug_code": "657800480",
+          "drug_system": "https://biz.kpis.or.kr/CodeSystem/kdcode"
+        },
+        "증상_발생일": "2022-06-22",
+        "증상_발생시간": null,
+        "증상": {
+          "피부": {
+            "발생여부": true,
+            "구체적인_증상": [
+              "부종",
+              "혈관 부종"
+            ],
+            "CTCAE_grade": "3"
+          },
+          "호흡기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "소화기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "심혈관계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "신경계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "아나필락시스": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "기타": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          }
+        },
+        "증상_CTCAE_grade": "3",
+        "인과성평가": "가능성 높음",
+        "약물치료": {
+          "약물치료여부": false,
+          "치료약물": null,
+          "응급실_방문여부": true
+        }
+      }
+    ],
+    "challenge_tests": [
+      {
+        "검사일": "2022-07-15",
+        "검사장소": null,
+        "검사약물": "celecoxib",
+        "검사약물_ATC코드": null,
+        "검사프로토콜": {
+          "검사유형": "경구유발",
+          "검사방법": "oral provocation test",
+          "투여용량": null,
+          "투여경로": null
+        },
+        "검사결과": "음성",
+        "결과_onset_분": null,
+        "결과_증상": null,
+        "전처치": null,
+        "비고": null,
+        "description_detailed": "'22.7.15 celecoxib oral provocation test:- "
+      }
+    ]
+  },
+  {
+    "meta_data": {
+      "identifier_value": "CBNUH_ADRS_20240325_009",
+      "reference_id": "Patient/10347",
+      "resource_id": "10047",
+      "onset_date": "2022-12-23",
+      "recorded_date": "2024-03-26",
+      "note": "세파클러(cefaclor) 과민반응\r\n\r\n(1) 원인약 사용금지: 세파클러, 세프트리악손\r\n(2) 유사약 사용주의: 세파계열 항생제 및 페니실린 계열 항생제는 교차반응 가능성 높아 투약 제한 추천 \r\n- 세포시틴, (세픽심, 세프포독심, 세프타지딤, 세프디토렌, 세프티족심, 세프피롬, 세페핌) 특히 사용주의\r\n(3) 사용가능약: (타 계열 항생제) 퀴놀론(quinolone), 마크로라이드(macrolide) 등 non-beta lactam 항생제는 일반적으로 사용 가능",
+      "description_total": "치주염으로 치과 방문 후 치과치료 -> cefaclor, dexibuprofen, mosapride 먹고 10분 이내 rash, urticaria 발생, 증상 심해져서 local 병원 방문해서 주사 맞고 귀가 -> 이후 계속 심해져서 ED visit, 당시 3분정도 의식소실 이력 있음.\r\n\r\n약물알레르기 확진검사>\r\n'22.12.23 cefaclor SPT++, amoxocillin SPT-, ceftriaxone SPT-\r\n'22.12.23 ceftriaxone IDT 강양성 "
+    },
+    "ADEs": [
+      {
+        "agent_name": "agent1",
+        "description_detailed": "치주염으로 치과 방문 후 치과치료 -> cefaclor, dexibuprofen, mosapride 먹고 10분 이내 rash, urticaria 발생, 증상 심해져서 local 병원 방문해서 주사 맞고 귀가 -> 이후 계속 심해져서 ED visit, 당시 3분정도 의식소실 이력 있음.",
+        "culprit_drug": {
+          "drug_name": "cefaclor",
+          "drug_code": null,
+          "drug_system": null
+        },
+        "증상_발생일": "YYYY-MM-DD",
+        "증상_발생시간": 10,
+        "증상": {
+          "피부": {
+            "발생여부": true,
+            "구체적인_증상": [
+              "rash",
+              "urticaria"
+            ],
+            "CTCAE_grade": "1"
+          },
+          "호흡기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "소화기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "심혈관계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "신경계": {
+            "발생여부": true,
+            "구체적인_증상": [
+              "의식소실"
+            ],
+            "CTCAE_grade": "4"
+          },
+          "아나필락시스": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "기타": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          }
+        },
+        "증상_CTCAE_grade": "4",
+        "인과성평가": "확실함",
+        "약물치료": {
+          "약물치료여부": false,
+          "치료약물": null,
+          "응급실_방문여부": true
+        }
+      },
+      {
+        "agent_name": "agent2",
+        "description_detailed": "원인약물: CEFACLOR DAEWOO CAP 250mg / (코드: 649600240) / 증상: 아나필락시스 / 중증도: severe / 발생: 2022-12-23",
+        "culprit_drug": {
+          "drug_name": "CEFACLOR DAEWOO CAP 250mg",
+          "drug_code": "649600240",
+          "drug_system": "https://biz.kpis.or.kr/CodeSystem/kdcode"
+        },
+        "증상_발생일": "2022-12-23",
+        "증상_발생시간": null,
+        "증상": {
+          "피부": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "호흡기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "소화기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "심혈관계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "신경계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "아나필락시스": {
+            "발생여부": true,
+            "구체적인_증상": [
+              "아나필락시스"
+            ],
+            "CTCAE_grade": "3"
+          },
+          "기타": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          }
+        },
+        "증상_CTCAE_grade": "3",
+        "인과성평가": "확실함",
+        "약물치료": {
+          "약물치료여부": true,
+          "치료약물": [
+            "3분정"
+          ],
+          "응급실_방문여부": false
+        }
+      }
+    ],
+    "challenge_tests": [
+      {
+        "검사일": "2022-12-23",
+        "검사장소": null,
+        "검사약물": "cefaclor",
+        "검사약물_ATC코드": null,
+        "검사프로토콜": {
+          "검사유형": "SPT",
+          "검사방법": null,
+          "투여용량": null,
+          "투여경로": null
+        },
+        "검사결과": "양성",
+        "결과_onset_분": 15,
+        "결과_증상": null,
+        "전처치": null,
+        "비고": null,
+        "description_detailed": "'22.12.23 cefaclor SPT++, amoxocillin SPT-, ceftriaxone SPT-'"
+      },
+      {
+        "검사일": "2022-12-23",
+        "검사장소": null,
+        "검사약물": "ceftriaxone",
+        "검사약물_ATC코드": null,
+        "검사프로토콜": {
+          "검사유형": "IDT",
+          "검사방법": null,
+          "투여용량": null,
+          "투여경로": null
+        },
+        "검사결과": "양성",
+        "결과_onset_분": 15,
+        "결과_증상": null,
+        "전처치": null,
+        "비고": null,
+        "description_detailed": "'22.12.23 ceftriaxone IDT 강양성'"
+      }
+    ]
+  },
+  {
+    "meta_data": {
+      "identifier_value": "CBNUH_ADRS_20240325_015",
+      "reference_id": "Patient/10338",
+      "resource_id": "10049",
+      "onset_date": "2024-01-22",
+      "recorded_date": "2024-03-26",
+      "note": "MR조영제 가도비스트 (gadobutrol) 과민반응\r\n\r\n(1) 원인조영제 사용금지: 가도비스트\r\n(2) 유사조영제 사용주의: 그 외 MR 조영제는 안정성 확인 후 투약 필요\r\n\r\n*MR조영제 사용시 전처치 추천\r\n- 검사 당일 아침, 저녁 solondo 15mg, 항히스타민제 복용\r\n- MR 촬영 후 2일동안 solondo 15mg, 항히스타민제 추가 복용",
+      "description_total": "'24.1.22일 전처치 없이 가도비스트 사용하여 Breast MR 촬영 -> 귀가 후 가습담담함 발진, 부종 발생 -> solondo 15mg 포함 약제 3일 복용. 피부발진 일주일 지속. mild desquamation\r\n\r\n약물알레르기 확진검사>\r\n시행하지 않음"
+    },
+    "ADEs": [
+      {
+        "agent_name": "agent1",
+        "description_detailed": "'24.1.22일 전처치 없이 가도비스트 사용하여 Breast MR 촬영 -> 귀가 후 가습담담함 발진, 부종 발생 -> solondo 15mg 포함 약제 3일 복용. 피부발진 일주일 지속. mild desquamation",
+        "culprit_drug": {
+          "drug_name": "가도비스트",
+          "drug_code": null,
+          "drug_system": null
+        },
+        "증상_발생일": "2022-01-24",
+        "증상_발생시간": null,
+        "증상": {
+          "피부": {
+            "발생여부": true,
+            "구체적인_증상": [
+              "발진",
+              "부종",
+              "mild desquamation"
+            ],
+            "CTCAE_grade": "1"
+          },
+          "호흡기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "소화기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "심혈관계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "신경계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "아나필락시스": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "기타": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          }
+        },
+        "증상_CTCAE_grade": "1",
+        "인과성평가": "확실함",
+        "약물치료": {
+          "약물치료여부": false,
+          "치료약물": null,
+          "응급실_방문여부": false
+        }
+      },
+      {
+        "agent_name": "agent2",
+        "description_detailed": "원인약물: GADOVIST INJ (PFS) 7.5mL / (코드: 641100391) / 증상: 피부 변색, 피부 변색, 피부 변색 / 중증도: moderate / 발생: 2024-01-22",
+        "culprit_drug": {
+          "drug_name": "GADOVIST INJ (PFS) 7.5mL",
+          "drug_code": "641100391",
+          "drug_system": "https://biz.kpis.or.kr/CodeSystem/kdcode"
+        },
+        "증상_발생일": "2024-01-22",
+        "증상_발생시간": null,
+        "증상": {
+          "피부": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "호흡기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "소화기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "심혈관계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "신경계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "아나필락시스": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "기타": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          }
+        },
+        "증상_CTCAE_grade": "not_evaluated",
+        "인과성평가": "가능성 높음",
+        "약물치료": {
+          "약물치료여부": true,
+          "치료약물": [
+            "경구용 스테로이드 (15mg)",
+            "solondo 15mg"
+          ],
+          "응급실_방문여부": false
+        }
+      }
+    ],
+    "challenge_tests": []
+  },
+  {
+    "meta_data": {
+      "identifier_value": "CBNUH_ADRS_20240328_003",
+      "reference_id": "Patient/10348",
+      "resource_id": "10051",
+      "onset_date": "2018-12-03",
+      "recorded_date": "2024-03-28",
+      "note": "세파클러 (cefaclor) 과민반응\r\n\r\n(1) 원인약 사용금지: 세파클러\r\n(2) 유사약 사용주의: 세파계열 항생제 및 페니실린 계열 항생제는 교차반응 가능성 높아 투약 제한 추천 \r\n- 세포시틴, (세픽심, 세프포독심, 세프타지딤, 세프디토렌, 세프티족심, 세프피롬, 세페핌) 특히 사용주의\r\n(3) 사용가능약: \r\n(저위험) '19.1.7 아목시실린 정맥 유발검사 이상소견 없었고, 이후 복용해도 괜찮았음\r\n(저위험) 상기 event 전후 ceftriaxone, cefpodoxime 복용하였으나 이상반응 없었음\r\n(타 계열) 퀴놀론(quinolone), 마크로라이드(macrolide) 등 non-beta lactam 항생제는 일반적으로 사용 가능",
+      "description_total": "\"18.12.03  2달 동안 감기 오래갔음 → local 병원에서 약 먹었는데 호전되지 않았음 → 1주일전 피곤, 소변보는데 불편해서 r/o UTI로 gentamycin, 면역력 높이는 리포웰 주사 맞았고, 경구약 복용 → 직후 후 재채기, 두드러기, 손 붓고, 숨 쉬기 불편한 증상 발생 → 119타고 본원 응급실\n\r\n약물알레르기 확진검사>\n'19.1.7 amoxicillin IDT 음성, amoxicillin IV challenge 음성\n'18.12.18 cefaclor IDT++ → systemic symptom+ (epinephrine 1:1000 0.3cc 투약)->전신 증상+\"\r\n"
+    },
+    "ADEs": [
+      {
+        "agent_name": "agent1",
+        "description_detailed": "18.12.03  2달 동안 감기 오래갔음 → local 병원에서 약 먹었는데 호전되지 않았음 → 1주일전 피곤, 소변보는데 불편해서 r/o UTI로 gentamycin, 면역력 높이는 리포웰 주사 맞았고, 경구약 복용 → 직후 후 재채기, 두드러기, 손 붓고, 숨 쉬기 불편한 증상 발생 → 119타고 본원 응급실",
+        "culprit_drug": {
+          "drug_name": "gentamycin",
+          "drug_code": null,
+          "drug_system": null
+        },
+        "증상_발생일": "2018-12-03",
+        "증상_발생시간": null,
+        "증상": {
+          "피부": {
+            "발생여부": true,
+            "구체적인_증상": [
+              "두드러기",
+              "손 붓고"
+            ],
+            "CTCAE_grade": "1"
+          },
+          "호흡기계": {
+            "발생여부": true,
+            "구체적인_증상": [
+              "숨 쉬기 불편"
+            ],
+            "CTCAE_grade": "2"
+          },
+          "소화기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "심혈관계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "신경계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "아나필락시스": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "기타": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          }
+        },
+        "증상_CTCAE_grade": "2",
+        "인과성평가": "확실함",
+        "약물치료": {
+          "약물치료여부": false,
+          "치료약물": null,
+          "응급실_방문여부": true
+        }
+      },
+      {
+        "agent_name": "agent2",
+        "description_detailed": "원인약물: CEFACLOR DAEHWA CAP 250mg / (코드: 645600250) / 증상: 아나필락시스 / 중증도: severe / 발생: 2018-12-03",
+        "culprit_drug": {
+          "drug_name": "CEFACLOR DAEHWA CAP 250mg",
+          "drug_code": "645600250",
+          "drug_system": "https://biz.kpis.or.kr/CodeSystem/kdcode"
+        },
+        "증상_발생일": "2018-12-03",
+        "증상_발생시간": null,
+        "증상": {
+          "피부": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "호흡기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "소화기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "심혈관계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "신경계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "아나필락시스": {
+            "발생여부": true,
+            "구체적인_증상": [
+              "아나필락시스"
+            ],
+            "CTCAE_grade": "3"
+          },
+          "기타": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          }
+        },
+        "증상_CTCAE_grade": "3",
+        "인과성평가": "확실함",
+        "약물치료": {
+          "약물치료여부": true,
+          "치료약물": [
+            "에피네프린 (0.3cc)"
+          ],
+          "응급실_방문여부": true
+        }
+      }
+    ],
+    "challenge_tests": [
+      {
+        "검사일": "2019-01-07",
+        "검사장소": null,
+        "검사약물": "amoxicillin",
+        "검사약물_ATC코드": null,
+        "검사프로토콜": {
+          "검사유형": "IDT",
+          "검사방법": "음성",
+          "투여용량": null,
+          "투여경로": null
+        },
+        "검사결과": "음성",
+        "결과_onset_분": null,
+        "결과_증상": null,
+        "전처치": null,
+        "비고": null,
+        "description_detailed": "'19.1.7 amoxicillin IDT 음성, amoxicillin IV challenge 음성"
+      },
+      {
+        "검사일": "2018-12-18",
+        "검사장소": null,
+        "검사약물": "cefaclor",
+        "검사약물_ATC코드": null,
+        "검사프로토콜": {
+          "검사유형": "IDT",
+          "검사방법": "IDT++",
+          "투여용량": "0.3cc",
+          "투여경로": null
+        },
+        "검사결과": "양성",
+        "결과_onset_분": null,
+        "결과_증상": "systemic symptom",
+        "전처치": "epinephrine 1:1000",
+        "비고": null,
+        "description_detailed": "'18.12.18 cefaclor IDT++ → systemic symptom+ (epinephrine 1:1000 0.3cc 투약)->전신 증상+"
+      }
+    ]
+  },
+  {
+    "meta_data": {
+      "identifier_value": "CBNUH_ADRS_20240327_003",
+      "reference_id": "Patient/10349",
+      "resource_id": "10053",
+      "onset_date": "2024-03-27",
+      "recorded_date": "2024-03-27",
+      "note": "진통소염제 (NSAID) 과민반응\r\n\r\n(1) 원인약 사용금지: 진통소염제, 아스피린(이소프로필안티피린)\r\n(2) 사용가능약: 셀레콕십, 아세트아미노펜\r\n                     (타 계열) 트라마돌 등 마약성 진통제\r\n\r\n*고용량의 아세트아미노펜(1000mg 이상)은 과민반응 증상 유발 가능하기 때문에 주의 필요",
+      "description_total": "'22.7.9일 진통소염제 포함된 약물 복용 후 발생한 전신 두드러기 등으로 응급실 방문. 평소 류마티스내과 celecoxib, acetaminophen 복용해도 괜찮았음\r\n\r\n약물알레르기 확진검사>\r\n'24.3.27 aspirin 경구유발검사 -> 100mg 복용 후 목 발진, 가슴답답, 기침 발생"
+    },
+    "ADEs": [
+      {
+        "agent_name": "agent1",
+        "description_detailed": "'22.7.9일 진통소염제 포함된 약물 복용 후 발생한 전신 두드러기 등으로 응급실 방문. 평소 류마티스내과 celecoxib, acetaminophen 복용해도 괜찮았음",
+        "culprit_drug": {
+          "drug_name": "진통소염제",
+          "drug_code": null,
+          "drug_system": null
+        },
+        "증상_발생일": "2022-07-09",
+        "증상_발생시간": null,
+        "증상": {
+          "피부": {
+            "발생여부": true,
+            "구체적인_증상": [
+              "전신 두드러기"
+            ],
+            "CTCAE_grade": "1"
+          },
+          "호흡기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "소화기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "심혈관계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "신경계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "아나필락시스": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "기타": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          }
+        },
+        "증상_CTCAE_grade": "1",
+        "인과성평가": "확실함",
+        "약물치료": {
+          "약물치료여부": false,
+          "치료약물": null,
+          "응급실_방문여부": true
+        }
+      },
+      {
+        "agent_name": "agent2",
+        "description_detailed": "원인약물: Aspirin protect 100MG/T (Aspirin) / (코드: 641100270) / 증상: 코 막힘, 코 막힘, 코 막힘 / 중증도: severe / 발생: 2024-03-27",
+        "culprit_drug": {
+          "drug_name": "Aspirin protect 100MG/T (Aspirin)",
+          "drug_code": "641100270",
+          "drug_system": "https://biz.kpis.or.kr/CodeSystem/kdcode"
+        },
+        "증상_발생일": "2024-03-27",
+        "증상_발생시간": null,
+        "증상": {
+          "피부": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "호흡기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "소화기계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "심혈관계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "신경계": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "아나필락시스": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          },
+          "기타": {
+            "발생여부": false,
+            "구체적인_증상": null,
+            "CTCAE_grade": null
+          }
+        },
+        "증상_CTCAE_grade": "not_evaluated",
+        "인과성평가": "확실함",
+        "약물치료": {
+          "약물치료여부": true,
+          "치료약물": null,
+          "응급실_방문여부": true
+        }
+      }
+    ],
+    "challenge_tests": [
+      {
+        "검사일": "2024-03-27",
+        "검사장소": null,
+        "검사약물": "aspirin",
+        "검사약물_ATC코드": null,
+        "검사프로토콜": {
+          "검사유형": "경구유발",
+          "검사방법": "경구 투여 후 증상 관찰",
+          "투여용량": "100mg",
+          "투여경로": null
+        },
+        "검사결과": "양성",
+        "결과_onset_분": null,
+        "결과_증상": "목 발진, 가슴답답, 기침",
+        "전처치": null,
+        "비고": null,
+        "description_detailed": "'24.3.27 aspirin 경구유발검사 -> 100mg 복용 후 목 발진, 가슴답답, 기침 발생"
+      }
+    ]
+  }
+]
